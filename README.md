@@ -93,7 +93,7 @@ AI-powered study assistant designed to help students prepare for examinations th
 
 <br><br>
 
-<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
+<a href="https://github.com/manojofficiall/SmartStudy-Assist/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-7F5CFF?style=for-the-badge">
 </a>
 
