@@ -145,7 +145,7 @@ Web-based placement preparation platform for tracking student progress, training
 
 <br><br>
 
-<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
+<a href="https://github.com/manojofficiall/Campus-Placement-Training-Tracksheet/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-7F5CFF?style=for-the-badge">
 </a>
 
