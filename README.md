@@ -129,7 +129,7 @@ Intelligent railway assistance system designed to provide railway information th
 
 <td width="50%" align="center">
 
-<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
+<a href="https://github.com/Aswin-hitech/AIRA-Your-AI-RAILWAY-ASSISTANT/tree/manoj/">
 
 <h3> Campus Placement Tracksheet</h3>
 
