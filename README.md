@@ -121,7 +121,7 @@ Intelligent railway assistance system designed to provide railway information th
 
 <br><br>
 
-<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
+<a href="https://github.com/Aswin-hitech/AIRA-Your-AI-RAILWAY-ASSISTANT/tree/manoj/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-00C6FF?style=for-the-badge">
 </a>
 
