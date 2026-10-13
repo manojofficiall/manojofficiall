@@ -55,12 +55,12 @@ Dedicated Computer Science student with a proven track record of developing scal
 
 <a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 
-<h3> AI House Price Prediction System</h3>
+<h3> AI Based plant leaf Prediction and Detection System </h3>
 
 </a>
 
 <p>
-Machine learning system that predicts house prices using property features and trained ML models.
+Machine learning system that predicts plant scores and solutions  using property features and trained ML models.
 </p>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -69,7 +69,7 @@ Machine learning system that predicts house prices using property features and t
 
 <br><br>
 
-<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
+<a href="https://github.com/manojofficiall/Ai-Based-Plant-Leaf-Predictions-and-Detections">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-00C6FF?style=for-the-badge">
 </a>
 
