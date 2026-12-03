@@ -31,7 +31,22 @@ Dedicated Computer Science student with a proven track record of developing scal
 </div>
 
 <hr>
+<hr>
 
+## 💻 Developer Terminal
+
+```bash
+manoj@github:~$ whoami
+Manoj Kumar - Full-Stack Developer & AI/ML Enthusiast
+
+manoj@github:~$ interests
+AI | Machine Learning | LLM | RAG | Robotics
+
+manoj@github:~$ currently_building
+Autonomous Legal Intelligence
+
+manoj@github:~$ status
+Always Learning and Building...
 ## 🎯 Core Competencies
 
 - **Full-Stack Web Development:** JavaScript, HTML5, CSS3, Responsive Design
