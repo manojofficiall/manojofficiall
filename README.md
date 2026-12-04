@@ -13,6 +13,21 @@
 <div align="center">
 
 [![PORTFOLIO](https://img.shields.io/badge/🌐_PORTFOLIO-555555?style=for-the-badge&logoColor=white)](https://manojofficiall.github.io/ManojkumarC_portfolio/)
+
+<div align="center">
+
+<a href="https://drive.google.com/drive/folders/15ATI9aBD_AeRRSEmsk7eNXgGmFzhOVRx?usp=sharing" target="_blank"
+   style="text-decoration:none;">
+
+  <img
+    src="https://img.shields.io/badge/📄_VIEW_MY_RESUME-A9825A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"
+    alt="View My Resume"
+  />
+
+</a>
+
+</div>
+
 [![GITHUB](https://img.shields.io/badge/◉_GITHUB-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manojofficiall)
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-087EBD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
