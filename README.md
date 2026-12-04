@@ -14,7 +14,7 @@
 
 [![PORTFOLIO](https://img.shields.io/badge/🌐_PORTFOLIO-555555?style=for-the-badge&logoColor=white)](https://manojofficiall.github.io/ManojkumarC_portfolio/)
 [![GITHUB](https://img.shields.io/badge/◉_GITHUB-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manojofficiall)
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-087EBD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojkumar-c-b039a2340/)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-087EBD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 </div>
 
@@ -31,22 +31,7 @@ Dedicated Computer Science student with a proven track record of developing scal
 </div>
 
 <hr>
-<hr>
 
-## 💻 Developer Terminal
-
-```bash
-manoj@github:~$ whoami
-Manoj Kumar - Full-Stack Developer & AI/ML Enthusiast
-
-manoj@github:~$ interests
-AI | Machine Learning | LLM | RAG | Robotics
-
-manoj@github:~$ currently_building
-Autonomous Legal Intelligence
-
-manoj@github:~$ status
-Always Learning and Building...
 ## 🎯 Core Competencies
 
 - **Full-Stack Web Development:** JavaScript, HTML5, CSS3, Responsive Design
@@ -70,12 +55,12 @@ Always Learning and Building...
 
 <a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 
-<h3> AI Based plant leaf Prediction and Detection System </h3>
+<h3> AI House Price Prediction System</h3>
 
 </a>
 
 <p>
-Machine learning system that predicts plant scores and solutions  using property features and trained ML models.
+Machine learning system that predicts house prices using property features and trained ML models.
 </p>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -84,7 +69,7 @@ Machine learning system that predicts plant scores and solutions  using property
 
 <br><br>
 
-<a href="https://github.com/manojofficiall/Ai-Based-Plant-Leaf-Predictions-and-Detections">
+<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-00C6FF?style=for-the-badge">
 </a>
 
@@ -108,7 +93,7 @@ AI-powered study assistant designed to help students prepare for examinations th
 
 <br><br>
 
-<a href="https://github.com/manojofficiall/SmartStudy-Assist/">
+<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-7F5CFF?style=for-the-badge">
 </a>
 
@@ -136,7 +121,7 @@ Intelligent railway assistance system designed to provide railway information th
 
 <br><br>
 
-<a href="https://github.com/Aswin-hitech/AIRA-Your-AI-RAILWAY-ASSISTANT/tree/manoj/">
+<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-00C6FF?style=for-the-badge">
 </a>
 
@@ -144,7 +129,7 @@ Intelligent railway assistance system designed to provide railway information th
 
 <td width="50%" align="center">
 
-<a href="https://github.com/Aswin-hitech/AIRA-Your-AI-RAILWAY-ASSISTANT/tree/manoj/">
+<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 
 <h3> Campus Placement Tracksheet</h3>
 
@@ -160,7 +145,7 @@ Web-based placement preparation platform for tracking student progress, training
 
 <br><br>
 
-<a href="https://github.com/manojofficiall/Campus-Placement-Training-Tracksheet/">
+<a href="https://manojofficiall.github.io/ManojkumarC_portfolio/">
 <img src="https://img.shields.io/badge/🌐%20VIEW%20PROJECT-7F5CFF?style=for-the-badge">
 </a>
 
