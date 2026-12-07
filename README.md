@@ -237,7 +237,6 @@ Web-based placement preparation platform for tracking student progress, training
 </table>
 
 <br>
-
 <hr>
 </div>
 
