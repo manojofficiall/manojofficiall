@@ -8,7 +8,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;AI%2FML+Enthusiast;Computer+Science+Student;Building+Smart+%26+Scalable+Solutions;Turning+Ideas+Into+Real+Projects" />
 
 <hr>
-
 <div align="center">
 
 [![PORTFOLIO](https://img.shields.io/badge/🌐_PORTFOLIO-555555?style=for-the-badge&logoColor=white)](https://manojofficiall.github.io/ManojkumarC_portfolio/)
@@ -97,7 +96,6 @@ Machine learning system that predicts house prices using property features and t
 <h3> Smart Study Exam Prep Assistant</h3>
 
 </a>
-
 <p>
 AI-powered study assistant designed to help students prepare for examinations through intelligent learning features.
 </p>
