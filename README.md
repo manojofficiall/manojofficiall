@@ -23,8 +23,6 @@
 </a>
 
 </div>
-
-
 </div>
 
 [![GITHUB](https://img.shields.io/badge/◉_GITHUB-151515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manojofficiall)
